@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Error</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; padding: 50px; }
+    h1 { color: red; }
+    pre { background: #eee; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Error: <%= message %></h1>
+  <% if (error.message) { %>
+    <p>Status: <%= error.message %></p>
+  <% } %>
+  <pre><%= error.stack %></pre>
+</body>
+</html>
